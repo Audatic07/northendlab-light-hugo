@@ -57,7 +57,7 @@
             <i class="ti-search"></i>
           </button>
           <div class="search-wrapper">
-            <form action="{{ `search` | absURL }}" class="h-100">
+            <form action="{{ `search` | absURL }}" class="h-100" onsubmit="return document.getElementById('search-query').value.trim() !== ''">
               <input
                 class="search-box px-4"
                 id="search-query"
